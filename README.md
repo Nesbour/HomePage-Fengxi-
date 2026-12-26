@@ -1,4 +1,4 @@
-# 风汐 · Personal Homepage
+# 風汐子 · Personal Homepage
 
 一个以蓝紫色为主色调的个人主页，采用原生 HTML、CSS 和 JavaScript 编写，无需安装依赖或构建工具。
 
